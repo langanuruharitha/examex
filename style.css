@@ -1,0 +1,21 @@
+body{
+    text-align: center;
+    margin:0;
+    background-color: aquamarine;
+    font-family: Arial, Helvetica, sans-serif;
+}
+nav{
+    background-color: black;
+    padding: 25px;
+}
+nav a{
+    text-decoration: underline;
+    margin: 25px;
+    color: white;
+}
+h1{
+    color: blueviolet;
+}
+p{
+    color: #3b003b;
+}
